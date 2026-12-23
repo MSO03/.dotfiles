@@ -29,3 +29,6 @@ eval "$(pyenv init -)"
 
 wallpaper=$(cat $HOME/.config/wallust/current_wallpaper/wallpaper_path)
 wallust run $wallpaper 
+
+complete -C /usr/bin/terraform terraform
+terraform -install-autocomplete
