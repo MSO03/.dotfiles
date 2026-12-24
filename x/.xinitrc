@@ -15,6 +15,8 @@ unclutter --timeout 3 &
 # Start simple compositor for transparency/shadows
 xcompmgr -c &
 
+xrandr --output HDMI-1 --auto --left-of eDP-1
+
 # Launch dwm as the main window manager
 exec dwm
  
