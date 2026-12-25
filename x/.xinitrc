@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Set wallpaper (must run before dwm starts)
-xwallpaper --stretch ~/dotfiles/x/wallpapers/house.jpg
+xwallpaper --stretch ~/wallpapers/house.jpg
 
 # Has to be before exec dwm, for dmenu to inherit 
 export PATH=/usr/local/bin:$PATH 
@@ -15,7 +15,7 @@ unclutter --timeout 3 &
 # Start simple compositor for transparency/shadows
 xcompmgr -c &
 
-xrandr --output HDMI-1 --auto --left-of eDP-1
+xrandr --output HDMI-1 --auto --right-of eDP-1
 
 # Launch dwm as the main window manager
 exec dwm
