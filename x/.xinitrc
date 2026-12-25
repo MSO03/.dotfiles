@@ -20,6 +20,8 @@ xkbet mousekeys
 xkbset exp =mousekeys
 xkbset ma 60 10 3 10 0
 
+xrandr --output eDP-1 --auto \
+         --output HDMI-1 --auto --left-of eDP-1 --primary
 
 # Launch dwm as the main window manager
 exec dwm
