@@ -27,8 +27,15 @@ export PATH="$HOME/.scripts/:$PATH"
 eval "$(pyenv init -)"
 
 
-wallpaper=$(cat $HOME/.config/wallust/current_wallpaper/wallpaper_path)
-wallust run $wallpaper 
-
 complete -C /usr/bin/terraform terraform
 terraform -install-autocomplete
+
+
+
+# Wallust monitor selection. for 2ndMonitorStart.sh script
+if [[ "$WALLUST_MONITOR" == "secondary" ]]; then
+  wallust run "$(cat "$HOME/.config/wallust/wallpaper_path/secondaryWallpaper")"
+else
+  wallust run "$(cat "$HOME/.config/wallust/wallpaper_path/primaryWallpaper")"
+fi
+

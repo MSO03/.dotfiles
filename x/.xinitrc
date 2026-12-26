@@ -1,8 +1,12 @@
 !/bin/bash
 
 # Set wallpaper (must run before dwm starts)
-wallpaper=$(cat $HOME/.config/wallust/current_wallpaper/wallpaper_path)
-xwallpaper --output all --zoom $wallpaper
+primaryWallpaper=$(cat $HOME/.config/wallust/wallpaper_path/primaryWallpaper)
+xwallpaper --output HDMI-1 --zoom $primaryWallpaper
+
+secondaryWallpaper=$(cat $HOME/.config/wallust/wallpaper_path/secondaryWallpaper)
+xwallpaper --output eDP-1 --zoom $secondaryWallpaper
+
 
  # Has to be before exec dwm, for dmenu to inherit 
  export PATH=/usr/local/bin:$PATH 
