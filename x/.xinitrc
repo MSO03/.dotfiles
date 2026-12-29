@@ -27,7 +27,10 @@ xkbset ma 60 10 3 10 0
 xrandr --output eDP-1 --auto \
  --output HDMI-1 --auto --right-of eDP-1 --primary
 
+
+~/.scripts/statusbar.sh &
+
 # Launch dwm as the main window manager
 exec dwm
- 
+xdotool key alt+F5 #For dwm and dwmenu wallust colors 
 
